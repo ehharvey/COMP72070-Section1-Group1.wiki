@@ -1,6 +1,21 @@
 This page stores design information. Specifically, it stores general system design information.
 
-# High-level
+Emil is exploring a possible "refactor". Though not much has been done on the project, it may help to drill down on the classes. We don't want too many classes, but having a lot of classes can help make debugging less painful 😛 
+
+# REFACTOR: High-level
+## Responsibilities (e.g., use cases)
+This list describes all possible responsibilities of the system. Later, we can assign them to objects.
+- TCP related things (establish connections, sending/receiving data, + more)
+- Tamagotchi client controller (validate input, send commands, auth byte conversion, response parsing)
+- Tamagotchi server controller (CRUD tamagotchis, receive commands, send responses, save to disk)
+
+## Objects
+- Tamagotchi Client
+- Tamagotchi Server
+- TCP Client
+- TCP Server
+
+# ORIGINAL: High-level
 The system has 2 general components: servers and clients. Clients initiate connections to servers, which in turn sends responses back to the client.
 
 ## Data information
