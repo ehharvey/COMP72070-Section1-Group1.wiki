@@ -14,6 +14,9 @@ This list describes all possible responsibilities of the system. Later, we can a
 - Tamagotchi Server
 - TCP Client
 - TCP Server
+- Client CLI (Command-line interface)
+- Server CLI
+- Client GUI
 
 # ORIGINAL: High-level
 The system has 2 general components: servers and clients. Clients initiate connections to servers, which in turn sends responses back to the client.
