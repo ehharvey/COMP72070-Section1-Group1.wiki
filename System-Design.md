@@ -9,7 +9,8 @@ This list describes all possible responsibilities of the system. Later, we can a
 - Tamagotchi client controller (validate input, send commands, auth byte conversion, response parsing)
 - Tamagotchi server controller (CRUD tamagotchis, receive commands, send responses, save to disk)
 
-## Objects
+## Classes
+- Tamagotchi
 - Tamagotchi Client
 - Tamagotchi Server
 - TCP Client
