@@ -1,13 +1,13 @@
-##Server API
+## Server API
 * Function(sleep, time)
 
 
-##Client API
+## Client API
 * ExecuteCommand()
 * QueueCommand()
 * ClearQueue()
 
-##Tamagotchi API
+## Tamagotchi API
 * NewTamagotchi()
 * DeleteTamagotchi()
 * RenameTamagotchi()
