@@ -1,13 +1,24 @@
 ## Server API
-* Function(sleep, time)
-
+* Function(Command enum, time)
 
 ## Client API
-* ExecuteCommand()
-* QueueCommand()
+* Login(AUTH)
+* Logout()
+* ExecuteCommand(Command enum, time)
+* QueueCommand(Command enum, time)
 * ClearQueue()
 
 ## Tamagotchi API
+CommandQueue[] = {(Command enum, time), (Command enum, time)};
+
 * NewTamagotchi()
 * DeleteTamagotchi()
 * RenameTamagotchi()
+
+* SetStat(Stat enum, Value) 
+* GetStats()
+
+* SetGraphics()
+* GetGraphics()
+
+* 
