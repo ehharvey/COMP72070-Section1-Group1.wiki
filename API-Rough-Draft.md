@@ -21,4 +21,4 @@ CommandQueue[] = {(Command enum, time), (Command enum, time)};
 * SetGraphics()
 * GetGraphics()
 
-* 
+
